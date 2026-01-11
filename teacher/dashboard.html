@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+    <style>
+        /* ===== Dashboard Layout ===== */
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        /* ===== Card ===== */
+        .card {
+            background: var(--card);
+            border-radius: 18px;
+            padding: 1.4rem;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35);
+        }
+
+        .card h3 {
+            margin-bottom: 0.6rem;
+        }
+
+        .card p {
+            font-size: 1.6rem;
+            font-weight: bold;
+        }
+
+        /* ===== Progress ===== */
+        .student-card h3 {
+            margin-bottom: 0.8rem;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .progress {
+            height: 100%;
+            background: linear-gradient(90deg, #6366f1, #22d3ee);
+            border-radius: 10px;
+            animation: grow 1s ease;
+        }
+
+        @keyframes grow {
+            from {
+                width: 0;
+            }
+        }
+
+        /* ===== Section Title ===== */
+        .section-title {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            opacity: 0.85;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="app">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h1>👩‍🏫 Teacher</h1>
+            <a href="dashboard.html" class="active">📊 Dashboard</a>
+            <a href="course-design.html">📚 Course</a>
+            <a href="worksheet.html">📝 Worksheet</a>
+            <a href="test.html">🧪 Test</a>
+        </aside>
+
+        <!-- MAIN -->
+        <main class="main">
+            <div class="header">
+                <h2>📊 Dashboard</h2>
+                <p>ภาพรวมการเรียนการสอนและความก้าวหน้าของนักเรียน</p>
+            </div>
+
+            <!-- STUDENT PROGRESS -->
+            <div class="section-title">👨‍🎓 ความก้าวหน้านักเรียน</div>
+            <div class="dashboard-grid">
+                <div class="card student-card">
+                    <h3>สมชาย</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width:65%"></div>
+                    </div>
+                </div>
+
+                <div class="card student-card">
+                    <h3>สมหญิง</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width:90%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SUMMARY -->
+            <div class="section-title">📌 สรุปภาพรวม</div>
+            <div class="dashboard-grid">
+                <div class="card">
+                    <h3>👨‍🎓 นักเรียน</h3>
+                    <p>32 คน</p>
+                </div>
+
+                <div class="card">
+                    <h3>📚 บทเรียน</h3>
+                    <p>8 บท</p>
+                </div>
+
+                <div class="card">
+                    <h3>📝 งานค้าง</h3>
+                    <p>5 คน</p>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+
+</html>
